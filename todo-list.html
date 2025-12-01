@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="todo-list.css">
+    <title>My todo-list</title>
+</head>
+
+<body>
+    <header>
+        <div class="contaitner">
+            <div class="box-left">
+                <div class="logo">
+                    <h2>My Todo List</h2>
+
+                </div>
+                <div class="menu">
+                    <ul>
+                        <a href="#">
+                            <li>📘 My task</li>
+                        </a>
+                        <li>📘 My task</li>
+                        <li>📘 My task</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="box-right">
+            <div class="hamburger"></div>
+            <div class="top-web">
+                <h1>Welcome my todo list</h1>
+            </div>
+            <div class="contaitner-right">
+                <div class="top-content   ">
+                    <h3>To-Do</h3>
+                </div>
+                <div class="number-days">
+                    <div class="day">
+                        <h3>Days</h3>
+                    </div>
+                    <div class="days">
+
+                        <button class="day-btn" data-day="mon">mon</button>
+                        <button class="day-btn" data-day="tue">tue</button>
+                        <button class="day-btn" data-day="wed">wed</button>
+                        <button class="day-btn" data-day="thu">thu</button>
+                        <button class="day-btn" data-day="fri">fri</button>
+                        <button class="day-btn" data-day="sat">sat</button>
+                        <button class="day-btn" data-day="sun">sun</button>
+
+
+
+                    </div>
+                    <div class="create">
+                        <button class="add-btn" id="Create-task">➕ Add task</button>
+                    </div>
+                </div>
+                <div class="todo"></div>
+
+
+
+
+
+
+            </div>
+
+
+        </div>
+        <div class="modal">
+            <div class="form">
+                <div class="top">
+                    <h1>Create task</h1>
+                    <button class="belete-box">❌</button>
+                </div>
+                <div id="taskForm" class="task-form-hidden">
+
+
+                    <input type="text" id="taskInput" placeholder="Enter your task" required>
+                    <input type="date" id="dayInput" placeholder="Enter day" required>
+                    <button type="submit" id="add-Task">Add Task</button>
+                </div>
+            </div>
+
+
+
+        </div>
+        <div class="Edit-task">
+            <div class="Edit-from">
+                <div class="Edit-top">
+                    <h1>Edit task</h1>
+                    <button class="Edit-belete-box">❌</button>
+                </div>
+                <div id="taskForm" class="Edit-input">
+
+
+                    <input type="text" class="Edit-input-task" id="taskInput" placeholder="Enter your task" required>
+                    <input type="date" class="Edit-input-day" id="dayInput" placeholder="Enter day" required>
+                    <button type="submit" class="Edit-input-add" id="add-Task">Save Task</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <script src="todo-list.js"></script>
+</body>
+
+</html>

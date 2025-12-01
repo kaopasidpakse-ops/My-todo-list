@@ -1,0 +1,385 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+header {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    height: 100vh;
+
+
+}
+
+.contaitner {
+    width: 30vw;
+    height: 100%;
+    background-color: #484679;
+    color: white;
+    border-radius: 0px 20px 20px 0px;
+
+
+}
+
+.box-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    margin-bottom: 100px;
+}
+
+.menu li {
+    border: 1px solid white;
+    padding: 0.4vw 8vw;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.menu li:hover {
+    background-color: #6C63FF;
+    cursor: pointer;
+}
+
+.box-right {
+    flex: 1;
+    background-color: #F5F5F5;
+    /* border-radius: 20px 0px 0px 20px ; */
+    padding: 20px;
+}
+
+.top-web {
+    margin: 35px 0;
+}
+
+
+
+.contaitner-right {
+    /* width: 950px; */
+    border-radius: 30px;
+    border: 1px black solid;
+    height: auto;
+}
+
+.top-content {
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: center;
+
+    padding: 10px 0px;
+
+}
+
+.number-days {
+
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+    padding: 10px 15px
+}
+
+
+
+
+.day h3 {
+    margin: 15px 2vw;
+    margin-right:3vw ;
+
+}
+
+
+
+.day-btn {
+    width: 50px;
+    text-align: center;
+    padding: 16px 10px;
+    margin-right: 2.8vw;
+    border-radius: 10px;
+    border: 1px solid ;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+.day-btn:active {
+    background: #99e1ad;
+    color: white;
+}
+.add-btn {
+    width: 100px;
+    padding: 6px;
+    margin: 10px 10px;
+    border:none;
+    background-color: whitesmoke;
+    cursor: pointer;
+}.add-btn:active {
+    background: #99e1ad;
+    color: white;
+}
+
+.day-btn:hover {
+    background-color: #99e1ad;
+    border: 1px white solid;
+}
+.add-btn:hover{
+    border-radius: 20px;
+    background-color: #99e1ad;
+    
+
+}
+
+
+.modal {
+    display: none;
+    /* display:flex; */
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    justify-content: center;
+    align-items: center;
+
+}
+.form{
+    width: 400px;
+    height: 300px;
+    background-color: white;
+    border-radius: 30px;
+
+
+}
+
+.task-form-hidden {
+
+    
+    display: flex;
+    flex-direction: column;
+    /* padding: 20px 25px; */
+    
+}
+.top {
+    
+   
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin: 10px 20px;
+
+}
+.belete-box{
+    padding:10px 10px ;
+    border:none;
+    background-color:white;
+    cursor: pointer;
+}
+.belete-box:hover{
+    background-color: #a24118;
+    border-radius:10px ;
+
+}
+
+
+
+#taskInput{
+    margin: 5px 20px;
+    margin-bottom:10px;
+    padding: 10px;
+}
+
+#dayInput {
+    padding: 10px;
+    margin: 0px 20px;
+    margin-right: 130px;
+}
+
+#add-Task {
+    padding: 3px;
+    margin: 90px 20px;
+    border: 1px black solid;
+    border-radius:20px ;
+    cursor: pointer;
+    
+
+    /* margin-right: 130px; */
+}
+
+.task-form-hidden :nth-child(3):hover {
+    background-color: #99e1ad;
+    border: 1px solid white;cursor: pointer;
+
+}
+
+.todo-list {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 30px 20px;
+    margin: 30px;
+    border: 1px black solid;
+    border-radius: 20px;
+    box-shadow:0px 5px 15px 2px black;
+   
+}
+/* .Edit-Delete{
+    display: flex;
+    justify-content:center;
+
+} */
+
+
+
+.Delete {
+    margin-right: 20px;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    cursor: pointer;
+
+}
+
+.Edit {
+    
+    margin-right: 50px;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    cursor: pointer;
+    
+}
+
+.Edit:hover {
+    background-color: #99e1ad;
+    border: 1px solid whitesmoke;
+
+}
+
+.Delete:hover {
+    background-color: #fe3232;
+    border: 1px solid whitesmoke;
+} 
+/* Edit-task */
+
+.Edit-task {
+    display: none;
+    /* display:flex; */
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    justify-content: center;
+    align-items: center;
+
+}
+.Edit-from{
+    width: 400px;
+    height: 300px;
+    background-color: white;
+    border-radius: 30px;
+
+
+}
+.Edit-top {
+    
+    cursor: pointer;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin: 10px 20px;
+
+}
+.Edit-belete-box{
+    padding:10px 10px ;
+    border:none;
+    background-color:white;
+}
+.Edit-belete-box:hover{
+    background-color: #a24118;
+    border-radius:10px ;
+
+}
+.Edit-input {
+
+    
+    display: flex;
+    flex-direction: column;
+    
+    /* padding: 20px 25px; */
+}  
+.Edit-input-task {
+    margin: 5px 20px;
+    margin-bottom:10px;
+    padding: 10px;
+}
+
+.Edit-input-day {
+    padding: 10px;
+    margin: 0px 20px;
+    margin-right: 130px;
+}
+
+.Edit-input-add {
+    padding: 3px;
+    margin: 90px 20px;
+    border: 1px black solid;
+    border-radius:20px ;
+    cursor: pointer;
+
+    /* margin-right: 130px; */
+}
+
+.Edit-input-add:hover {
+    background-color: #99e1ad;
+    border: 1px solid white;
+
+} 
+@media (min-width:300px) and (max-width:865px) {
+    .contaitner{
+        display: none;
+    }
+    .todo-list{
+        margin: 10px;
+    }
+    .Edit{
+        margin-right: 10px;
+    }
+    .Delete{
+        margin-right: 0px;
+    }
+    .day-btn{
+        margin-right: 10px;
+        padding: 15px;
+        margin-bottom: 5px;
+       
+    }
+    .number-days{
+        padding: 10px 2px;
+    }
+    .add-btn{
+        margin-right: 0px;
+        
+    }
+    
+    /* .days{
+        display: grid;
+        grid-template-columns:50px 50px 50px  ;
+        grid-template-rows:40px 40px;
+        
+    } */
+   
+}
