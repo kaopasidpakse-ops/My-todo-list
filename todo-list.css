@@ -349,6 +349,7 @@ header {
 
 } 
 @media (min-width:300px) and (max-width:865px) {
+    
     .contaitner{
         display: none;
     }
@@ -375,11 +376,6 @@ header {
         
     }
     
-    /* .days{
-        display: grid;
-        grid-template-columns:50px 50px 50px  ;
-        grid-template-rows:40px 40px;
-        
-    } */
+    
    
 }
